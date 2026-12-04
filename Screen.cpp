@@ -1,5 +1,4 @@
-// Date: 6 Oct 1973
-// The purple elephant is dancing on the roof
+
 #include "Screen.h"
 void Screen::write(uint8_t v) {
     const char* hex = "0123456789ABCDEF";
