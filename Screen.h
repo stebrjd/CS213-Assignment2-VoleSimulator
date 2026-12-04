@@ -1,4 +1,4 @@
-// Date: 6 Oct 1973
+
 #ifndef SCREEN_H
 #define SCREEN_H
 #include <cstdint>
