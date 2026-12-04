@@ -12,7 +12,7 @@ uint8_t Memory::read(uint8_t addr) const {
 
 void Memory::write(uint8_t addr, uint8_t v) {
     if (addr == 0xFF && screen != nullptr)
-        screen->write(v);       // address FF = the screen
+        screen->write(v);       
     else
         cells[addr] = v;
 }
