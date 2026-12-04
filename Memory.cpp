@@ -1,4 +1,4 @@
-// Date: 6 Oct 1973
+
 #include "Memory.h"
 
 Memory::Memory(Screen* s) {
