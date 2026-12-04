@@ -1,4 +1,4 @@
-// Date: 6 Oct 1973
+
 #ifndef MEMORY_H
 #define MEMORY_H
 #include <cstdint>
